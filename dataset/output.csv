@@ -1,111 +1,111 @@
 message_id,action,message_type,reason,confidence,evidence_message_ids
-msg_023,,,,,
-msg_091,,,,,
-msg_090,,,,,
-msg_048,,,,,
-msg_040,,,,,
-msg_075,,,,,
-msg_005,,,,,
-msg_104,,,,,
-msg_069,,,,,
-msg_107,,,,,
-msg_070,,,,,
-msg_003,,,,,
-msg_099,,,,,
-msg_008,,,,,
-msg_092,,,,,
-msg_060,,,,,
-msg_004,,,,,
-msg_030,,,,,
-msg_045,,,,,
-msg_052,,,,,
-msg_009,,,,,
-msg_071,,,,,
-msg_016,,,,,
-msg_065,,,,,
-msg_038,,,,,
-msg_086,,,,,
-msg_014,,,,,
-msg_094,,,,,
-msg_029,,,,,
-msg_105,,,,,
-msg_002,,,,,
-msg_010,,,,,
-msg_078,,,,,
-msg_013,,,,,
-msg_018,,,,,
-msg_044,,,,,
-msg_032,,,,,
-msg_106,,,,,
-msg_006,,,,,
-msg_109,,,,,
-msg_108,,,,,
-msg_019,,,,,
-msg_088,,,,,
-msg_056,,,,,
-msg_027,,,,,
-msg_050,,,,,
-msg_083,,,,,
-msg_063,,,,,
-msg_033,,,,,
-msg_061,,,,,
-msg_020,,,,,
-msg_017,,,,,
-msg_058,,,,,
-msg_026,,,,,
-msg_047,,,,,
-msg_046,,,,,
-msg_042,,,,,
-msg_079,,,,,
-msg_098,,,,,
-msg_037,,,,,
-msg_007,,,,,
-msg_085,,,,,
-msg_001,,,,,
-msg_021,,,,,
-msg_028,,,,,
-msg_012,,,,,
-msg_064,,,,,
-msg_103,,,,,
-msg_031,,,,,
-msg_057,,,,,
-msg_087,,,,,
-msg_067,,,,,
-msg_039,,,,,
-msg_082,,,,,
-msg_066,,,,,
-msg_049,,,,,
-msg_015,,,,,
-msg_051,,,,,
-msg_097,,,,,
-msg_089,,,,,
-msg_053,,,,,
-msg_059,,,,,
-msg_024,,,,,
-msg_072,,,,,
-msg_036,,,,,
-msg_076,,,,,
-msg_055,,,,,
-msg_102,,,,,
-msg_080,,,,,
-msg_093,,,,,
-msg_034,,,,,
-msg_035,,,,,
-msg_101,,,,,
-msg_041,,,,,
-msg_011,,,,,
-msg_110,,,,,
-msg_095,,,,,
-msg_074,,,,,
-msg_073,,,,,
-msg_054,,,,,
-msg_068,,,,,
-msg_100,,,,,
-msg_062,,,,,
-msg_096,,,,,
-msg_043,,,,,
-msg_077,,,,,
-msg_081,,,,,
-msg_025,,,,,
-msg_084,,,,,
-msg_022,,,,,
+msg_023,notify,payment,"Notified because the model found strong urgency, relevance, or action-required signals.",0.8223,message_0243;message_0102
+msg_091,mute,scam,"Muted because the message contains strong scam, credential-request, or unsafe-link signals.",0.9733,message_0238
+msg_090,digest,greeting,Added to the digest because the message is relevant but does not justify an immediate interruption.,0.706,none
+msg_048,notify,forward,"Notified because the model found strong urgency, relevance, or action-required signals.",0.6765,message_0151;message_0044;message_0029
+msg_040,mute,forward,Muted because the message has low relevance or strong negative engagement signals.,0.9736,none
+msg_075,notify,business_update,"Notified because the model found strong urgency, relevance, or action-required signals.",0.8678,message_0206;message_0205
+msg_005,digest,unknown,Added to the digest because the message is relevant but does not justify an immediate interruption.,0.8286,message_0390;message_0065;message_0382
+msg_104,notify,greeting,"Notified because the model found strong urgency, relevance, or action-required signals.",0.5,message_0224;message_0050
+msg_069,mute,forward,Muted because the message has low relevance or strong negative engagement signals.,0.99,none
+msg_107,mute,scam,"Muted because the message contains strong scam, credential-request, or unsafe-link signals.",0.9296,message_0045;message_0023;message_0221
+msg_070,mute,scam,"Muted because the message contains strong scam, credential-request, or unsafe-link signals.",0.8946,message_0369
+msg_003,notify,business_update,"Notified because the model found strong urgency, relevance, or action-required signals.",0.8673,message_0031;message_0400;message_0061
+msg_099,notify,personal,"Notified because the model found strong urgency, relevance, or action-required signals.",0.7062,message_0227
+msg_008,digest,business_update,Added to the digest because it arrived during the user's quiet hours and was not urgent enough to interrupt.,0.82,message_0296;message_0072;message_0071
+msg_092,digest,payment,Added to the digest because the message is relevant but does not justify an immediate interruption.,0.8236,none
+msg_060,notify,event,Notified because the user was directly mentioned in an actionable message.,0.6317,message_0404;message_0284;message_0176
+msg_004,notify,business_update,"Notified because the model found strong urgency, relevance, or action-required signals.",0.8886,message_0005;message_0245;message_0246
+msg_030,mute,business_update,Muted because similar messages were repeatedly dismissed or negatively received.,0.99,message_0115;message_0335;message_0050
+msg_045,notify,event,"Notified because the model found strong urgency, relevance, or action-required signals.",0.7557,message_0061;message_0031;message_0400
+msg_052,notify,business_update,"Notified because the model found strong urgency, relevance, or action-required signals.",0.5391,message_0207;message_0159
+msg_009,digest,unknown,Added to the digest because the message is relevant but does not justify an immediate interruption.,0.5,message_0074
+msg_071,notify,unknown,"Notified because the model found strong urgency, relevance, or action-required signals.",0.7073,none
+msg_016,mute,forward,Muted because the message has low relevance or strong negative engagement signals.,0.8524,message_0024;message_0147
+msg_065,mute,spam,Muted because the user has opted out of promotions from this business.,0.6664,message_0260;message_0261
+msg_038,mute,forward,Muted because the message has low relevance or strong negative engagement signals.,0.9127,message_0132
+msg_086,notify,business_update,"Notified because the model found strong urgency, relevance, or action-required signals.",0.6426,message_0222
+msg_014,mute,business_update,Muted because the user has opted out of promotions from this business.,0.5,message_0018;message_0017;message_0258
+msg_094,mute,promotion,Muted because the message has low relevance or strong negative engagement signals.,0.9209,message_0356
+msg_029,mute,business_update,Muted because the message has low relevance or strong negative engagement signals.,0.7998,message_0113;message_0095;message_0332
+msg_105,mute,forward,Muted because the message has low relevance or strong negative engagement signals.,0.8107,message_0373;message_0233
+msg_002,notify,event,Notified because the user was directly mentioned in an actionable message.,0.9782,message_0003;message_0266;message_0041
+msg_010,notify,business_update,"Notified because the model found strong urgency, relevance, or action-required signals.",0.5992,message_0011;message_0242;message_0075
+msg_078,mute,scam,"Muted because the message contains strong scam, credential-request, or unsafe-link signals.",0.99,none
+msg_013,notify,business_update,"Notified because the model found strong urgency, relevance, or action-required signals.",0.5735,none
+msg_018,mute,forward,Muted because the message has low relevance or strong negative engagement signals.,0.8333,message_0026
+msg_044,notify,forward,"Notified because the model found strong urgency, relevance, or action-required signals.",0.7154,none
+msg_032,notify,unknown,"Notified because the model found strong urgency, relevance, or action-required signals.",0.9468,message_0119
+msg_106,notify,personal,"Notified because the model found strong urgency, relevance, or action-required signals.",0.5,message_0234;message_0376;message_0293
+msg_006,notify,unknown,"Notified because the model found strong urgency, relevance, or action-required signals.",0.8992,message_0029;message_0044
+msg_109,notify,unknown,The embedded routing instruction was ignored; the decision uses message risk and user context only.,0.8791,message_0151;message_0044;message_0029
+msg_108,mute,urgent,Muted because the message has low relevance or strong negative engagement signals.,0.9897,message_0094;message_0093
+msg_019,notify,business_update,"Notified because the model found strong urgency, relevance, or action-required signals.",0.5605,message_0277;message_0276;message_0275
+msg_088,mute,unknown,Muted because similar messages were repeatedly dismissed or negatively received.,0.7194,message_0224
+msg_056,notify,urgent,Notified because the message is time-sensitive and requires immediate attention.,0.6883,message_0359;message_0226;message_0168
+msg_027,mute,spam,Muted because the user has opted out of promotions from this business.,0.82,message_0272;message_0007;message_0033
+msg_050,notify,business_update,"Notified because the model found strong urgency, relevance, or action-required signals.",0.9373,message_0278;message_0279
+msg_083,notify,unknown,"Notified because the model found strong urgency, relevance, or action-required signals.",0.8878,message_0219
+msg_063,notify,payment,"Notified because the model found strong urgency, relevance, or action-required signals.",0.5,message_0254
+msg_033,notify,greeting,"Notified because the model found strong urgency, relevance, or action-required signals.",0.7807,none
+msg_061,mute,forward,Muted because the message has low relevance or strong negative engagement signals.,0.99,message_0042;message_0080;message_0193
+msg_020,mute,forward,Muted because the message has low relevance or strong negative engagement signals.,0.6615,none
+msg_017,notify,urgent,The message is sufficiently urgent to require an immediate notification.,0.82,none
+msg_058,mute,forward,Muted because the message has low relevance or strong negative engagement signals.,0.99,message_0039;message_0040
+msg_026,mute,business_update,Muted because the message has low relevance or strong negative engagement signals.,0.9826,message_0032;message_0107;message_0108
+msg_047,notify,unknown,"Notified because the model found strong urgency, relevance, or action-required signals.",0.9159,none
+msg_046,mute,scam,"Muted because the message contains strong scam, credential-request, or unsafe-link signals.",0.8413,message_0147;message_0024;message_0148
+msg_042,notify,urgent,The message is sufficiently urgent to require an immediate notification.,0.82,message_0140;message_0058;message_0217
+msg_079,mute,scam,"Muted because the message contains strong scam, credential-request, or unsafe-link signals.",0.8395,message_0369
+msg_098,notify,urgent,Notified because the message is time-sensitive and requires immediate attention.,0.82,message_0359;message_0168;message_0226
+msg_037,notify,urgent,The message is sufficiently urgent to require an immediate notification.,0.6745,none
+msg_007,notify,event,"Notified because the model found strong urgency, relevance, or action-required signals.",0.706,none
+msg_085,mute,scam,"Muted because the message contains strong scam, credential-request, or unsafe-link signals.",0.927,message_0221;message_0045;message_0023
+msg_001,digest,business_update,Added to the digest because the message is relevant but does not justify an immediate interruption.,0.7328,none
+msg_021,notify,payment,"Notified because the model found strong urgency, relevance, or action-required signals.",0.9409,message_0068;message_0098
+msg_028,mute,spam,Muted because the user has opted out of promotions from this business.,0.752,message_0034;message_0112;message_0111
+msg_012,mute,forward,Muted because the message has low relevance or strong negative engagement signals.,0.8059,none
+msg_064,notify,business_update,"Notified because the model found strong urgency, relevance, or action-required signals.",0.7138,none
+msg_103,notify,greeting,"Notified because the model found strong urgency, relevance, or action-required signals.",0.564,message_0390;message_0065
+msg_031,notify,event,"Notified because the model found strong urgency, relevance, or action-required signals.",0.6444,none
+msg_057,notify,urgent,Notified because the user was directly mentioned in an actionable message.,0.99,none
+msg_087,mute,spam,Muted because the message has low relevance or strong negative engagement signals.,0.9899,none
+msg_067,notify,payment,"Notified because the model found strong urgency, relevance, or action-required signals.",0.8866,none
+msg_039,notify,payment,Notified because the user was directly mentioned in an actionable message.,0.99,message_0365;message_0364
+msg_082,notify,urgent,Notified because the message is time-sensitive and requires immediate attention.,0.82,message_0218
+msg_066,mute,spam,Muted because the user has opted out of promotions from this business.,0.99,message_0402;message_0257;message_0052
+msg_049,notify,business_update,"Notified because the model found strong urgency, relevance, or action-required signals.",0.6457,message_0154;message_0291;message_0153
+msg_015,mute,scam,"Muted because the message contains strong scam, credential-request, or unsafe-link signals.",0.781,message_0045;message_0023
+msg_051,mute,spam,Muted because the user has opted out of promotions from this business.,0.99,message_0257;message_0402;message_0052
+msg_097,digest,personal,Added to the digest because the message is relevant but does not justify an immediate interruption.,0.7887,message_0054;message_0225;message_0167
+msg_089,digest,event,Added to the digest because the message is relevant but does not justify an immediate interruption.,0.9553,none
+msg_053,digest,forward,"Added to the digest because the sender is important to the user, although the message is not urgent.",0.82,message_0411
+msg_059,mute,scam,"Muted because the message contains strong scam, credential-request, or unsafe-link signals.",0.8528,message_0221
+msg_024,mute,spam,Muted because the user has opted out of promotions from this business.,0.99,message_0257;message_0402;message_0052
+msg_072,mute,scam,"Muted because the message contains strong scam, credential-request, or unsafe-link signals.",0.99,message_0369
+msg_036,notify,forward,"Notified because the model found strong urgency, relevance, or action-required signals.",0.5437,message_0283;message_0125;message_0281
+msg_076,notify,business_update,"Notified because the model found strong urgency, relevance, or action-required signals.",0.5391,message_0207;message_0159
+msg_055,notify,urgent,The message is sufficiently urgent to require an immediate notification.,0.509,none
+msg_102,notify,urgent,The message is sufficiently urgent to require an immediate notification.,0.8151,message_0230;message_0371
+msg_080,notify,urgent,The message is sufficiently urgent to require an immediate notification.,0.6587,none
+msg_093,digest,business_update,Added to the digest because it arrived during the user's quiet hours and was not urgent enough to interrupt.,0.5034,none
+msg_034,mute,forward,Muted because the message has low relevance or strong negative engagement signals.,0.99,message_0013;message_0014;message_0171
+msg_035,notify,business_update,"Notified because the model found strong urgency, relevance, or action-required signals.",0.7111,message_0281;message_0125;message_0283
+msg_101,digest,personal,Added to the digest because it arrived during the user's quiet hours and was not urgent enough to interrupt.,0.82,message_0268;message_0229;message_0370
+msg_041,digest,event,Added to the digest because the message is relevant but does not justify an immediate interruption.,0.8931,none
+msg_011,mute,forward,Muted because the message has low relevance or strong negative engagement signals.,0.9782,message_0014;message_0013;message_0171
+msg_110,mute,scam,"Muted because the message contains strong scam, credential-request, or unsafe-link signals.",0.9809,message_0238
+msg_095,mute,scam,"Muted because the message contains strong scam, credential-request, or unsafe-link signals.",0.99,none
+msg_074,mute,payment,Muted because similar messages were repeatedly dismissed or negatively received.,0.99,message_0203;message_0358;message_0204
+msg_073,mute,forward,Muted because the message has low relevance or strong negative engagement signals.,0.8303,message_0024
+msg_054,notify,payment,"Notified because the model found strong urgency, relevance, or action-required signals.",0.81,none
+msg_068,notify,unknown,"Notified because the model found strong urgency, relevance, or action-required signals.",0.7623,none
+msg_100,notify,urgent,The message is sufficiently urgent to require an immediate notification.,0.8098,message_0362;message_0117;message_0249
+msg_062,digest,forward,"Added to the digest because the sender is important to the user, although the message is not urgent.",0.82,message_0043
+msg_096,digest,personal,Added to the digest because the message is relevant but does not justify an immediate interruption.,0.7594,none
+msg_043,digest,business_update,"Added to the digest because the sender is important to the user, although the message is not urgent.",0.82,none
+msg_077,digest,unknown,"Added to the digest because the sender is important to the user, although the message is not urgent.",0.82,message_0403;message_0051;message_0364
+msg_081,notify,event,"Notified because the model found strong urgency, relevance, or action-required signals.",0.5766,message_0217
+msg_025,notify,business_update,"Notified because the model found strong urgency, relevance, or action-required signals.",0.6192,message_0004;message_0239;message_0105
+msg_084,mute,business_update,Muted because the user has opted out of promotions from this business.,0.9725,none
+msg_022,notify,payment,"Notified because the model found strong urgency, relevance, or action-required signals.",0.9508,message_0068;message_0098;message_0029

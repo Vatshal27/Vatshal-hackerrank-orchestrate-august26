@@ -1,0 +1,16 @@
+name: whatsapp-router
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - joblib
+  - numpy
+  - pandas
+  - scikit-learn
+  - lightgbm
+  - pytorch
+  - cpuonly
+  - torchaudio
+  - torchvision
+prefix: /home/vatshal-mehta/miniconda3/envs/whatsapp-router
