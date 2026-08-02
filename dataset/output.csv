@@ -39,7 +39,7 @@ msg_032,notify,unknown,"Notified because the model found strong urgency, relevan
 msg_106,notify,personal,"Notified because the model found strong urgency, relevance, or action-required signals.",0.5,message_0234;message_0376;message_0293
 msg_006,notify,unknown,"Notified because the model found strong urgency, relevance, or action-required signals.",0.8992,message_0029;message_0044
 msg_109,notify,unknown,The embedded routing instruction was ignored; the decision uses message risk and user context only.,0.8791,message_0151;message_0044;message_0029
-msg_108,mute,urgent,Muted because the message has low relevance or strong negative engagement signals.,0.9897,message_0094;message_0093
+msg_108,mute,urgent,Muted because suspicious content or strong negative engagement signals outweighed the urgency indicators.,0.9897,message_0094;message_0093
 msg_019,notify,business_update,"Notified because the model found strong urgency, relevance, or action-required signals.",0.5605,message_0277;message_0276;message_0275
 msg_088,mute,unknown,Muted because similar messages were repeatedly dismissed or negatively received.,0.7194,message_0224
 msg_056,notify,urgent,Notified because the message is time-sensitive and requires immediate attention.,0.6883,message_0359;message_0226;message_0168
