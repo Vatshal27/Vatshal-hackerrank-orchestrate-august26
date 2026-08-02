@@ -6,12 +6,15 @@ from data import (
     prepare_dataset,
     print_dataset_summary,
 )
+import pandas as pd
+from pathlib import Path
 from features import (
     build_relationship_features,
     build_semantic_personalization_features,
 )
 from media import save_initial_content_tables
-
+from fusion import build_final_feature_table
+from model import run_final_routing_stage
 
 def main() -> None:
     print("=" * 70)
@@ -258,15 +261,69 @@ def main() -> None:
         status = "exists" if file_path.exists() else "missing"
         print(f"- [{status}] {file_path}")
 
-    print("\n" + "=" * 70)
-    print("Message-understanding stage completed successfully.")
-    print("=" * 70)
+    print("\n[7/8] Building final feature table...")
+
+    final_features = build_final_feature_table(
+        dataset=dataset,
+        message_analysis=message_analysis,
+        semantic_features=semantic_features,
+        personal_relationships=personal_relationships,
+        group_relationships=group_relationships,
+    )
 
     print(
-        "\nNext stage: combine personalization, relationships, "
-        "risk, message meaning and notification context to "
-        "train the final routing model."
+        "Final feature rows           : "
+        f"{len(final_features)}"
     )
+
+    print(
+        "Final feature columns        : "
+        f"{len(final_features.columns)}"
+    )
+
+    print("\n[8/8] Training and running final router...")
+
+    training, predictions, evaluation = (
+        run_final_routing_stage(
+            dataset=dataset,
+            final_features=final_features,
+        )
+    )
+
+    print(
+        "Training rows                : "
+        f"{len(training)}"
+    )
+
+    print(
+        "Prediction rows              : "
+        f"{len(predictions)}"
+    )
+
+    print(
+        "Leave-one-out accuracy       : "
+        f"{evaluation['accuracy']:.4f}"
+    )
+
+    print("\nFinal action distribution:")
+    print(
+        predictions["action"]
+        .value_counts()
+        .to_string()
+    )
+
+    print("\nMessage types by action:")
+    print(
+        pd.crosstab(
+            predictions["message_type"],
+            predictions["action"],
+        ).to_string()
+    )
+
+    print("\n" + "=" * 70)
+    print("Complete routing pipeline finished successfully.")
+    print("Output written to dataset/output.csv")
+    print("=" * 70)
 
 
 if __name__ == "__main__":
