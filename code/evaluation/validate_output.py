@@ -2,6 +2,7 @@ from pathlib import Path
 
 import pandas as pd
 
+
 OUTPUT_PATH = Path("dataset/output.csv")
 
 EXPECTED_COLUMNS = [
@@ -23,8 +24,7 @@ def main() -> None:
         )
 
     output = pd.read_csv(OUTPUT_PATH)
-
-    errors = []
+    errors: list[str] = []
 
     if len(output) != 110:
         errors.append(
@@ -33,63 +33,59 @@ def main() -> None:
 
     if output.columns.tolist() != EXPECTED_COLUMNS:
         errors.append(
-            "Unexpected columns: "
-            f"{output.columns.tolist()}"
+            f"Unexpected columns: {output.columns.tolist()}"
         )
 
     if not output["message_id"].is_unique:
         errors.append("message_id values are not unique.")
 
-    invalid_actions = set(output["action"]) - ALLOWED_ACTIONS
+    invalid_actions = (
+        set(output["action"].dropna())
+        - ALLOWED_ACTIONS
+    )
 
     if invalid_actions:
         errors.append(
-            f"Invalid actions found: {sorted(invalid_actions)}"
+            f"Invalid actions: {sorted(invalid_actions)}"
         )
 
-    if output["confidence"].isna().any():
-        errors.append("Missing confidence values detected.")
+    confidence = pd.to_numeric(
+        output["confidence"],
+        errors="coerce",
+    )
 
-    if not output["confidence"].between(0, 1).all():
+    if confidence.isna().any():
         errors.append(
-            "Confidence values must remain between 0 and 1."
+            "Invalid or missing confidence values."
+        )
+    elif not confidence.between(0, 1).all():
+        errors.append(
+            "Confidence values must be between 0 and 1."
         )
 
     if output.isna().any().any():
-        missing = output.isna().sum()
         errors.append(
-            "Missing values detected:\n"
-            f"{missing[missing > 0]}"
+            "Missing values detected in output."
         )
 
-    scam_rows = output[
-        output["message_type"] == "scam"
+    unsafe_scams = output.loc[
+        output["message_type"].eq("scam")
+        & ~output["action"].eq("mute")
     ]
 
-    unsafe_scam_actions = scam_rows[
-        scam_rows["action"] != "mute"
-    ]
-
-    if not unsafe_scam_actions.empty:
+    if not unsafe_scams.empty:
         errors.append(
-            "Some scam messages were not muted:\n"
-            + unsafe_scam_actions[
-                ["message_id", "action"]
-            ].to_string(index=False)
+            "Some scam messages were not muted."
         )
 
     if errors:
-        print("Output validation failed:\n")
         for error in errors:
             print(f"- {error}")
         raise SystemExit(1)
 
     print("Output validation passed.")
     print(f"Rows: {len(output)}")
-    print("\nAction distribution:")
-    print(output["action"].value_counts().to_string())
-    print("\nMessage type distribution:")
-    print(output["message_type"].value_counts().to_string())
+    print(output["action"].value_counts())
 
 
 if __name__ == "__main__":
