@@ -711,6 +711,15 @@ def build_reason(
             "but does not justify an immediate interruption."
         )
 
+    if (
+        final_action == "mute"
+        and row["message_type"] == "urgent"
+    ):
+        return (
+            "Muted because suspicious content or strong negative "
+            "engagement signals outweighed the urgency indicators."
+        )
+
     return (
         "Muted because the message has low relevance or strong "
         "negative engagement signals."
